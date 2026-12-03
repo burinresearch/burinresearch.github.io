@@ -6,7 +6,8 @@ Static HTML and CSS with no build step and no JavaScript. Pages serves the repos
 
 - `index.html`: the site
 - `CNAME`: custom domain
-- `og.jpg`: social preview, the approved launch graphic
-- `burin-wordmark.svg`, `burin-mark.svg`, `favicon.*`: brand assets (frozen)
+- 404.html: not-found page
+- burin-wordmark.svg, favicon.svg: brand assets (frozen)
+- robots.txt, sitemap.xml: crawler files
 
 Contact: hello@burinresearch.com
