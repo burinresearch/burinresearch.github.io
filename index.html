@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burin Research — Independent AI research lab</title>
+<meta name="description" content="Burin Research is an independent AI research lab focused on efficient language models, post-training, specialization and reproducible research. Small compute. Open research. Measurable results.">
+<meta name="theme-color" content="#0E0F11">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://burinresearch.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Burin Research">
+<meta property="og:description" content="Independent AI research lab. Small compute. Open research. Measurable results.">
+<meta property="og:url" content="https://burinresearch.com/">
+<meta property="og:image" content="https://burinresearch.com/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@burinresearch">
+<style>
+:root{--ink:#0E0F11;--graphite:#1E2024;--steel:#A9AEB6;--paper:#F3F0E8;--copper:#C8743F;--deep:#8F4A24;--line:#2A2D33;
+--sans:Inter,"Inter Display",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--paper);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
+background:repeating-linear-gradient(115deg,transparent 0 22px,rgba(139,144,153,.09) 22px 23px);
+-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000);mask-image:linear-gradient(90deg,transparent 30%,#000)}
+a{color:var(--copper);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--copper);outline-offset:3px;border-radius:2px}
+.wrap{position:relative;max-width:1040px;margin:0 auto;padding:0 24px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+header.top img{height:52px;width:auto;display:block}
+nav a{font:500 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--steel);margin-left:22px}
+nav a:hover{color:var(--paper);text-decoration:none}
+.hero{padding:72px 0 64px}
+.eyebrow{font:500 13px var(--mono);letter-spacing:.3em;text-transform:uppercase;color:var(--copper);margin:0 0 20px}
+h1{font:600 clamp(34px,6vw,60px)/1.08 var(--sans);letter-spacing:-.02em;margin:0 0 22px;max-width:16em}
+.lede{font-size:clamp(18px,2.4vw,21px);color:#d8d5cd;max-width:40em;margin:0 0 30px}
+.tag{font:500 15px var(--mono);color:var(--steel);margin:0 0 34px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 18px;border:1px solid var(--line);border-radius:8px;color:var(--paper);font:500 14px var(--mono)}
+.btn.primary{background:var(--copper);border-color:var(--copper);color:var(--ink);font-weight:600}
+.btn:hover{text-decoration:none;border-color:var(--copper)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font:500 13px var(--mono);letter-spacing:.24em;text-transform:uppercase;color:var(--copper);margin:0 0 26px}
+h3{font:600 19px/1.3 var(--sans);margin:0 0 8px}
+p{margin:0 0 16px}.muted{color:var(--steel)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--graphite);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card p{color:#cfccc4;margin:0;font-size:16px}
+.status{display:inline-block;font:500 12px var(--mono);color:var(--steel);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-top:14px}
+.two{display:grid;gap:40px;grid-template-columns:1fr 1fr}
+.empty{border:1px dashed #3a3e46;border-radius:12px;padding:26px;color:var(--steel)}
+ul.plain{list-style:none;padding:0;margin:0}ul.plain li{padding:10px 0;border-bottom:1px solid var(--line)}
+ul.plain li:last-child{border-bottom:0}
+dl{margin:0}dt{font:500 13px var(--mono);color:var(--steel);margin-top:14px}dd{margin:2px 0 0}
+footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--steel);font-size:14px}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+@media(max-width:720px){body{font-size:16px}.two{grid-template-columns:1fr;gap:28px}.hero{padding:44px 0 40px}nav{display:none}section{padding:42px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a href="#top" aria-label="Burin Research home"><img src="burin-wordmark.svg" alt="burin RESEARCH" width="184" height="52"></a>
+<nav aria-label="Primary"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+<div class="hero">
+<p class="eyebrow">Introducing</p>
+<h1>An independent AI research lab.</h1>
+<p class="lede">We explore how far focused research can push existing language models: efficient models, post-training, specialization and reproducible evaluation, starting from a single consumer-grade GPU.</p>
+<p class="tag">Small compute. Open research. Measurable results.</p>
+<div class="btns"><a class="btn primary" href="https://github.com/burinresearch">GitHub</a><a class="btn" href="https://huggingface.co/burinresearch">Hugging Face</a><a class="btn" href="https://x.com/burinresearch">X</a><a class="btn" href="https://www.linkedin.com/company/burinresearch">LinkedIn</a></div>
+</div>
+
+<section id="about">
+<h2>About</h2>
+<div class="two">
+<div><p>Burin Research is an independent lab. Instead of competing on parameter count, we study how far careful post-training, data work and evaluation can improve open models.</p>
+<p>Our approach is to experiment, measure, validate and publish: training recipes, evaluation methods, findings and open-source artifacts.</p></div>
+<div><p>A burin is an engraver's tool. Small, precise and capable of making deliberate changes. That is the philosophy behind our research.</p>
+<p class="muted">Our current workstation is a starting point, not a ceiling.</p></div>
+</div>
+</section>
+
+<section id="research">
+<h2>Research directions</h2>
+<div class="grid">
+<div class="card"><h3>Efficient language models</h3><p>Small and efficient models, and what they can do well.</p></div>
+<div class="card"><h3>LLM post-training</h3><p>SFT, DPO, GRPO, LoRA and QLoRA, compared against parent models.</p></div>
+<div class="card"><h3>Efficient reasoning and inference</h3><p>Getting more from the models we already have.</p></div>
+<div class="card"><h3>Domain-specific models</h3><p>Dataset-driven development of specialized models.</p></div>
+<div class="card"><h3>Agents and harness optimization</h3><p>Agent architectures, tools, harnesses and evaluation.</p></div>
+<div class="card"><h3>Reproducible training and evaluation</h3><p>Recipes, configurations and baselines others can rerun.</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>TrainLM</h3><p>LLM post-training and optimization.</p><span class="status">In development</span></div>
+<div class="card"><h3>GPTFoundry</h3><p>Dataset-driven development of specialized language models.</p><span class="status">In development</span></div>
+<div class="card"><h3>AgentFoundry</h3><p>AI agent architectures, harnesses and evaluation.</p><span class="status">In development</span></div>
+<div class="card"><h3>MiniMind-EN</h3><p>An English-first adaptation of MiniMind for accessible language model pretraining.</p><span class="status">In development</span></div>
+</div>
+<p class="muted" style="margin-top:18px">These projects are works in progress. No results or releases are claimed here until they are measured against a verified baseline.</p>
+</section>
+
+<section id="publications">
+<h2>Publications, models and reports</h2>
+<div class="empty"><p style="margin:0"><strong style="color:var(--paper)">Nothing published yet.</strong> Research papers, technical reports, model releases and benchmarks will be listed here when they are ready. Every release will state its base model, training data, compute and benchmarks, including where it does worse than its parent model.</p></div>
+</section>
+
+<section id="standards">
+<h2>Publication standards</h2>
+<ul class="plain">
+<li>No benchmark result is reported without a verified baseline.</li>
+<li>Hypotheses are kept separate from findings, and meaningful negative results are published.</li>
+<li>Every release ships with its configuration, seeds, hardware, evaluation method and reproduction instructions.</li>
+<li>Upstream licenses are respected, and unfinished models are never announced as releases.</li>
+</ul>
+</section>
+
+<section id="infrastructure">
+<h2>Research infrastructure</h2>
+<p>Today the lab runs on a single workstation: an NVIDIA RTX 5060 Ti with 16 GB of VRAM, an AMD Ryzen 7 3700X and 64 GB of RAM. It is where the work starts.</p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<dl>
+<dt>Email</dt><dd><a href="mailto:hello@burinresearch.com">hello@burinresearch.com</a></dd>
+<dt>Code</dt><dd><a href="https://github.com/burinresearch">github.com/burinresearch</a></dd>
+<dt>Models and datasets</dt><dd><a href="https://huggingface.co/burinresearch">huggingface.co/burinresearch</a></dd>
+<dt>Updates</dt><dd><a href="https://x.com/burinresearch">x.com/burinresearch</a> · <a href="https://www.linkedin.com/company/burinresearch">LinkedIn</a></dd>
+</dl>
+</section>
+</main>
+
+<footer><div class="row"><span>Burin Research · Independent AI research lab · Pune, India</span><span>Small compute. Open research. Measurable results.</span></div></footer>
+</div>
+</body>
+</html>
